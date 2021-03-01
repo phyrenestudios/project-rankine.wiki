@@ -42,7 +42,7 @@ Count will refer to the number of items in the itemstack.
 * Contains tag "forge:ingots" or in registry name contains "ingot": 9 * count
 * Contains tag "forge:nuggets" or in registry name contains "nugget": count
 * Registry name contains "scrap": 2 * count
-* All other items: 9
+* All other items: 9 * count
 
 The total amount of alloy produced by a furnace is the amount of material divided by 10. It cannot be less than 1 or greater than 64.
 

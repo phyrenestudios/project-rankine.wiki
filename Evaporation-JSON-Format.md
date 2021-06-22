@@ -14,6 +14,8 @@ A recipe type that is used by the Evaporation Boiler and Evaporation Tower struc
 
 **large**: Boolean, set to true by default. Determines whether the Evaporation Tower (true) or Evaporation Boiler (false) structure should be used.
 
+**cookTime**: Integer. Determines the number of ticks required until recipe completion. Evaporation Towers can increase height to decrease processing time.
+
 **input**: JSON object. Inside this object is the variable "block" which must be set to the fluid that will be placed in the structure. 
 
 **bucket**: JSON object. Inside this object is the variable "item"/"tag" which is set to help with JEI integration. The item/tag provided does not have to be a bucket. This is mainly used to tell the player which liquid they need to place in the structure.

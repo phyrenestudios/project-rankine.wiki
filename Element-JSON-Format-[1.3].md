@@ -49,23 +49,42 @@ All of these stats act as JSON objects, with the string in quotations below acti
 * "toughness" - Determines the toughness added with other elements to the alloy. Additive.
 
 ### Stat specific variables:
-All of the following are _JSON Arrays_ and within each stat should be the same size.
+All of the following are _JSON Arrays_ and within each stat should be the same size. All variables must be defined for each increase of size in any array.
 
 **breaks**: Integer JSON Array. Determines where the current stat formula stops (less than or equal to). 
 
 **formulas**: String JSON Array. Only specific arguments can be used in this variable which determine the format of the formula used for other variables. Below are the possible arguments (where x is the percentage, and **a** and **b** are variables defined below).
 * "LINEAR": (**a***x + **b**)
+
 * "POWER": (x^**a** + **b**)
+
 * "EXPONENTIAL": (**a**^x + **b**)
+
 * "LOGARITHMIC": (**a**ln(x) + **b**)
+>Uses the log function with a base of e.
+
 * "LOG10": (**a**log10(x) + **b**)
+>Uses the log function with a base of 10.
 * "CONSTANT": (**a**)
+>Uses a constant using variable **a** and ignores the values of x and b.
 
 **a**: Float JSON Array. Determines the value of variable "a" in the formula. See above.
 
 **b**: Float JSON Array. Determines the value of variable "b" in the formula. See above.
 
-**modifiers**: String JSON Array. Only specific arguments can be used in this variable which can be used to make more complex formulas.
+**modifiers**: String JSON Array. Only specific arguments can be used in this variable which can be used to make more complex formulas. Below are the possible arguments (where f is the output of the formula and **limit** is the variable defined below).
+* "NONE": (f)
+>Returns the value of f with no modification.
+* "ABSOLUTE_VALUE": (abs(f))
+>Returns the value of f ignoring negatives.
+* "CEILING": (ceil(f))
+>Returns the value of f rounded down to the nearest integer.
+* "FLOOR": (floor(f))
+>Returns the value of f rounded up to the nearest integer.
+* "MAX": (max(f,**limit**))
+>Returns the greatest of the two values, f and **limit**.
+* "MIN": (min(f,**limit**))
+>Returns the lowest of the two values, f and **limit**.
 
 **limit**: Float JSON Array. Used for modifier formulas. See above.
 

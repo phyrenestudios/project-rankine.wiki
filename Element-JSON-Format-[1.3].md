@@ -34,7 +34,7 @@ The Element recipe type is used for the alloying system of the mod.
 
 Following these variables begin the stat JSON objects. There are two types of stats: Additive and Min/Max. 
 * Additive stats combine together (Element1 stat + Element2 stat + Element3 stat).
-* Min/Max stats will take the highest and lowest value from the combination of elements and perform (Max - Min) for the final stat result in the alloy. 
+* Min/Max stats will take the highest and lowest value from the combination of elements and perform (Max + Min) for the final stat result in the alloy. (Min can only be 0 or a negative number as both min and max are set to 0 by default).
 
 All of these stats act as JSON objects, with the string in quotations below acting as the variable name. The following stats can be defined in an element:
 * "durability" - Determines the durability added with other elements to the alloy. Additive.

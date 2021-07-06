@@ -85,6 +85,10 @@ All of the following are _JSON Arrays_ and within each stat should be the same s
 >Returns the greatest of the two values, f and **limit**.
 * "MIN": (min(f,**limit**))
 >Returns the lowest of the two values, f and **limit**.
+* "ADDITION": (extra = **limit**)
+>Adds an optional addition/subtraction to the variable of **x** in the original formula. (ex. (**a**log10(x+extra) + **b**))
+* "MULTIPLIER": (extra = **limit**)
+>Adds an optional multiplier/divisor to the variable of **x** in the original formula. (ex. (**a**^(x*extra) + **b**))
 
 **limit**: Float JSON Array. Used for modifier formulas. See above.
 

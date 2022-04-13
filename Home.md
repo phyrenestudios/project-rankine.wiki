@@ -4,4 +4,4 @@ The main goal of this wiki is to assist players in modifying Project Rankine in 
 
 Information regarding gameplay features and progression can be found using the Patchouli guidebook, JEI and information on our discord.
 
-This wiki is a work-in-progress and will be updated periodically with new information.
+The wiki will soon be moved to a new location at [https://cannolicatfish.github.io/docs/next/home](https://cannolicatfish.github.io/docs/next/home)!
